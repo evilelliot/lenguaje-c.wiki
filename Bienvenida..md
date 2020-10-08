@@ -1,0 +1,1 @@
+Bienvenida al repaso de lenguaje C.
